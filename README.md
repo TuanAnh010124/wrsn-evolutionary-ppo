@@ -1,0 +1,2 @@
+### Tối ưu hóa thời gian sống mạng cảm biến không dây có thể sạc lại WRSNs
+Sử dụng phương pháp học tăng cường dựa trên chính sách - thuật toán PPO (Proximal Policy Optimization), kết hợp phương pháp Heuristic nhằm tăng hiệu quả của PPO. Tối ưu tham số bằng giải thuật di truyền (GA)
